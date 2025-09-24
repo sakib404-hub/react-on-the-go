@@ -41,13 +41,14 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    flex-wrap: wrap;
     gap: 20px;
 }
 .visitedFlagCard{
     height: 100px;
     width: 150px;
 }
-.imageBox{
+.imageBox2{
     height: 100%;
     width: 100%;
 }

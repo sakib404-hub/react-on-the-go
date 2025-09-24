@@ -37,7 +37,7 @@ const Countries = ({ countriesPromise }) => {
                 {
                     countryVisited.map((country) =>
                         <div key={country.ccn3.ccn3} className='visitedFlagCard'>
-                            <img src={country.flags.flags.png} alt={country.flags.flags.alt} className='imageBox' />
+                            <img src={country.flags.flags.png} alt={country.flags.flags.alt} className='imageBox2' />
                         </div>
                     )
                 }
